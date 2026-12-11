@@ -40,11 +40,14 @@ h2{font-size:clamp(2.3rem,4vw,4rem);line-height:1.05;letter-spacing:-.066em;font
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 .intro strong{font-weight:700;color:var(--ink)}
-.blueprint{margin:0;min-width:0;background:#182c72;color:#fff;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #162863;background-image:linear-gradient(#8da1e112 1px,transparent 1px),linear-gradient(90deg,#8da1e112 1px,transparent 1px);background-size:22px 22px}
-.blueprint header{height:auto;display:block;margin:0;padding:1.35rem 1.5rem 0;border:none}
-.blueprint h2{color:#fff;font-size:clamp(1.7rem,2.7vw,2.7rem);font-weight:550;letter-spacing:-.05em}
-.blueprint .topology{display:block;width:100%;height:auto;max-height:340px}
-.blueprint figcaption{font:500 .84rem/1.5 var(--mono);color:#e1e7ff;padding:.8rem 1.5rem;border-top:1px solid #6273a4}
+.signature {
+  display:block;
+  width:clamp(10rem,21vw,19rem);
+  height:auto;
+  justify-self:center;
+  color:var(--blue);
+  pointer-events:none;
+}
 .disciplines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);padding:1.4rem 0 1.7rem;gap:2rem}
 .disciplines div+div{border-left:1px solid var(--line);padding-left:2rem}
 .disciplines dt{font:500 .77rem/1.5 var(--mono);text-transform:uppercase;letter-spacing:.065em;color:var(--muted)}
@@ -53,7 +56,7 @@ h2{font-size:clamp(2.3rem,4vw,4rem);line-height:1.05;letter-spacing:-.066em;font
 .role h3{margin:.2rem 0 .45rem;font-size:1.6rem;letter-spacing:-.045em;line-height:1.2}
 .role p{max-width:57ch;color:var(--muted)}.role+.role{margin-top:1.4rem;border-top:1px solid var(--line);padding-top:1.4rem}
 .role .meta{color:var(--blue)}
-@media(max-width:680px){.blueprint header{padding:1rem 1rem 0}.blueprint figcaption{padding:.75rem 1rem}.disciplines{grid-template-columns:1fr;gap:0;padding:.4rem 0}.disciplines div,.disciplines div+div{padding:.7rem 0;border:0}.disciplines div+div{border-top:1px solid var(--line)}.disciplines dd{margin-top:.1rem}.experience{grid-template-columns:1fr;gap:1.5rem}.brand span{display:none}}
+@media(max-width:680px){.hero{position:relative}.signature{position:absolute;top:4.7rem;right:2%;width:clamp(3.1rem,12vw,4.4rem)}.disciplines{grid-template-columns:1fr;gap:0;padding:.4rem 0}.disciplines div,.disciplines div+div{padding:.7rem 0;border:0}.disciplines div+div{border-top:1px solid var(--line)}.disciplines dd{margin-top:.1rem}.experience{grid-template-columns:1fr;gap:1.5rem}.brand span{display:none}}
 </style>
 </head>
 <body>
@@ -67,23 +70,13 @@ h2{font-size:clamp(2.3rem,4vw,4rem);line-height:1.05;letter-spacing:-.066em;font
 <p class="intro">I build and maintain the backend of a payment gateway at Akam Parnian. My infrastructure work spans <strong>Kubernetes</strong>, <strong>Linux automation</strong> and <strong>CI/CD</strong>.</p>
 <div class="cta"><a class="primary" href="#work">View my work</a><a class="textlink" href="https://linkedin.com/in/Soheilisazade">LinkedIn</a></div>
 <div class="locator"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 8c0 4-6 10-6 10S4 12 4 8a6 6 0 1 1 12 0Z"/><circle cx="10" cy="8" r="2"/></svg>Tabriz, Iran</div></div>
-<figure class="blueprint"><header><h2>Inside my Kubernetes cluster</h2></header>
-<svg class="topology" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 295" role="img" aria-labelledby="topology-title topology-desc">
-<title id="topology-title">Three-node kubeadm cluster</title><desc id="topology-desc">One Ubuntu control plane and two worker nodes use containerd and Calico networking.</desc>
-<defs><pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse"><path d="m0 0 48 24m0-24L0 24" fill="none" stroke="#9eaff2" stroke-opacity=".27" stroke-width=".7"/></pattern></defs>
-<path d="M35 173 250 64l215 109-215 108Z" fill="url(#grid)" stroke="#8296d0" stroke-width=".7" stroke-opacity=".6"/>
-<g fill="none" stroke="#ffd29c" stroke-width="2.6" stroke-linejoin="round"><path d="M250 115v18l-103 52v13m103-65 103 52v13"/></g>
-<circle cx="250" cy="133" r="3.8" fill="#ffd29c"/>
-<g transform="translate(250 86)" stroke="#d3ddff" stroke-width="1.25" stroke-linejoin="round"><g transform="translate(0 0)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -12)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -24)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -24)"><path d="m-20 1 19-9 20 9-19 9Z" fill="none" stroke="#ebeeff"/><path d="m-10 1 9-4 9 4-9 4Z" fill="#192d72" stroke="none"/></g></g><g transform="translate(145 186)" stroke="#d3ddff" stroke-width="1.25" stroke-linejoin="round"><g transform="translate(0 0)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -12)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -12)"><path d="m-20 1 19-9 20 9-19 9Z" fill="none" stroke="#ebeeff"/><path d="m-10 1 9-4 9 4-9 4Z" fill="#192d72" stroke="none"/></g></g><g transform="translate(355 186)" stroke="#d3ddff" stroke-width="1.25" stroke-linejoin="round"><g transform="translate(0 0)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -12)"><path d="M-46 0 0-22 46 0 0 22Z" fill="#728ce1"/><path d="M-46 0 0 22v10L-46 10Z" fill="#314eaa"/><path d="m0 22 46-22v10L0 32Z" fill="#203785"/>
-        <path d="m-39 6 8 4m4 2 6 3m4 2 6 3" fill="none" stroke="#afc7ff" stroke-width="1.7"/><path d="m32 10 5-2" stroke="#ffd19e" stroke-width="2.4"/></g><g transform="translate(0 -12)"><path d="m-20 1 19-9 20 9-19 9Z" fill="none" stroke="#ebeeff"/><path d="m-10 1 9-4 9 4-9 4Z" fill="#192d72" stroke="none"/></g></g>
-<g fill="#f3f5ff" text-anchor="middle" font-family="ui-monospace,monospace" font-size="16"><text x="250" y="27">Control plane</text><text x="145" y="247">Worker 01</text><text x="355" y="247">Worker 02</text></g></svg>
-<figcaption>Ubuntu · kubeadm · containerd · Calico</figcaption></figure>
+<svg class="signature" viewBox="0 0 220 160" aria-hidden="true" focusable="false">
+  <g fill="currentColor">
+    <path d="M153 24c-7-12-27-15-47-10-24 6-48 21-55 40-6 15 1 26 17 33l22 10c13 6 16 11 11 19-8 12-28 21-48 22-18 1-30-4-37-15l-7 6c9 16 26 23 48 22 28-2 57-15 69-33 12-20 1-32-20-42l-20-9c-10-5-14-10-10-19 6-12 22-23 36-27 14-4 24-2 29 5z"/>
+    <path d="M159 68c-10 15-24 38-31 53-7 16-3 27 9 28 15 2 34-13 57-39l-5-5c-17 19-31 29-37 28-4-1-3-5 0-12 7-14 17-31 32-52z"/>
+    <ellipse cx="187" cy="46" rx="8" ry="11" transform="rotate(32 187 46)"/>
+  </g>
+</svg>
 </section>
 <dl class="disciplines" aria-label="DevOps skills"><div><dt>Containers &amp; orchestration</dt><dd><strong>Kubernetes · Docker · Helm</strong></dd></div><div><dt>Provisioning &amp; automation</dt><dd><strong>Ansible · Terraform · Bash</strong></dd></div><div><dt>Delivery &amp; observability</dt><dd><strong>GitLab CI/CD · Prometheus · Grafana</strong></dd></div></dl>
 <section class="work" id="work" aria-labelledby="worktitle"><div class="workhead"><h2 id="worktitle">Selected projects</h2><span class="meta">Public repositories</span></div>
